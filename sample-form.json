@@ -1,0 +1,937 @@
+{
+  "title": "Knowledge, Attitude and Practices (KAP) towards Anaemia (KAP-TA)",
+  "questions": [
+    {
+      "questionNumber": "K1",
+      "questionText": "Have you ever heard about Anaemia?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "K2",
+      "questionText": "Is anaemia a health problem?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "K3",
+      "questionText": "What is the normal Haemoglobin level for the women of your age (18-49yrs)?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "11g/dl",
+          "requiresInput": false
+        },
+        {
+          "text": "12g/dl",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "K4",
+      "questionText": "Anaemia is primarily caused by the deficiency of which micronutrient?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Iron",
+          "requiresInput": false
+        },
+        {
+          "text": "Calcium",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "K5",
+      "questionText": "Does heavy menstrual bleeding cause anaemia?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "K6",
+      "questionText": "Can infections like malaria cause anaemia?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "K7",
+      "questionText": "Feeling more tired, lightheaded and breathlessness are the most common symptoms of anaemia?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "K8",
+      "questionText": "Which of the following foods are rich sources of iron?",
+      "questionType": "multiselect",
+      "options": [
+        {
+          "text": "Green leafy vegetables",
+          "requiresInput": false
+        },
+        {
+          "text": "Beans and peas",
+          "requiresInput": false
+        },
+        {
+          "text": "Eggs, organ and flesh meat",
+          "requiresInput": false
+        },
+        {
+          "text": "Milk and curd",
+          "requiresInput": false
+        },
+        {
+          "text": "Ghee and oils",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "K9",
+      "questionText": "Which of the following foods increase iron absorption in the body?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Vitamin C rich foods like orange, lemon",
+          "requiresInput": false
+        },
+        {
+          "text": "Vitamin D rich foods like milk, mushrooms",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "K10",
+      "questionText": "Which drinks decrease the iron absorption when taken with meals?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Chaach, Lassi, Milk shake",
+          "requiresInput": false
+        },
+        {
+          "text": "Tea/Coffee",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "K11",
+      "questionText": "How can anaemia be prevented?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Consumption of iron rich foods in the diet",
+          "requiresInput": false
+        },
+        {
+          "text": "Intake of Iron/Folic Acid Tablets as prescribed",
+          "requiresInput": false
+        },
+        {
+          "text": "Deworming as prescribed",
+          "requiresInput": false
+        },
+        {
+          "text": "All of the above",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "K12",
+      "questionText": "Can Iron-Folic Acid (IFA) supplementation prevent anaemia?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "K13",
+      "questionText": "Which of the following foods can help prevent anaemia?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Ragi, Jowar, Bajra",
+          "requiresInput": false
+        },
+        {
+          "text": "Rice, Maida, Maize",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "K14",
+      "questionText": "Are there any local remedies in your village to treat anaemia?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": true,
+          "inputPlaceholder": "Please describe the local remedies"
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "K15",
+      "questionText": "Can you elaborate the remedies used?",
+      "questionType": "multiselect",
+      "options": [
+        {
+          "text": "Consumption of any special food",
+          "requiresInput": false
+        },
+        {
+          "text": "Use of traditional medicines",
+          "requiresInput": false
+        },
+        {
+          "text": "Use of some different cooking utensils",
+          "requiresInput": false
+        },
+        {
+          "text": "Any other",
+          "requiresInput": true,
+          "inputPlaceholder": "Please specify"
+        }
+      ]
+    },
+    {
+      "questionNumber": "A16",
+      "questionText": "How likely do you think you are to be iron deficient/anaemic?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Not likely",
+          "requiresInput": false
+        },
+        {
+          "text": "Not sure",
+          "requiresInput": false
+        },
+        {
+          "text": "Likely",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "A17",
+      "questionText": "How serious do you think Iron deficiency anaemia is?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Not serious",
+          "requiresInput": false
+        },
+        {
+          "text": "Not sure",
+          "requiresInput": false
+        },
+        {
+          "text": "Serious",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "A18",
+      "questionText": "Do you agree that it is important to get your haemoglobin levels checked?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Disagree",
+          "requiresInput": false
+        },
+        {
+          "text": "Neutral",
+          "requiresInput": false
+        },
+        {
+          "text": "Agree",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "A19",
+      "questionText": "Do you agree consuming iron rich foods can help prevent anaemia?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Disagree",
+          "requiresInput": false
+        },
+        {
+          "text": "Neutral",
+          "requiresInput": false
+        },
+        {
+          "text": "Agree",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "A20",
+      "questionText": "Do you agree it is difficult to procure and prepare iron rich foods?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Disagree",
+          "requiresInput": false
+        },
+        {
+          "text": "Neutral",
+          "requiresInput": false
+        },
+        {
+          "text": "Agree",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "A21",
+      "questionText": "Do you agree having vitamin C rich citrus foods like amla, orange, lemon can help increase iron absorption?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Disagree",
+          "requiresInput": false
+        },
+        {
+          "text": "Neutral",
+          "requiresInput": false
+        },
+        {
+          "text": "Agree",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "A22",
+      "questionText": "Do you agree local remedies can help prevent anaemia?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Disagree",
+          "requiresInput": false
+        },
+        {
+          "text": "Neutral",
+          "requiresInput": false
+        },
+        {
+          "text": "Agree",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "A23",
+      "questionText": "How important is consuming Iron and Folic Acid tablets when prescribed?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Not important",
+          "requiresInput": false
+        },
+        {
+          "text": "Not sure",
+          "requiresInput": false
+        },
+        {
+          "text": "Important",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "A24",
+      "questionText": "How important is deworming when prescribed?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Not important",
+          "requiresInput": false
+        },
+        {
+          "text": "Not sure",
+          "requiresInput": false
+        },
+        {
+          "text": "Important",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "A25",
+      "questionText": "Do you agree it is important to wash hands and maintain hygiene?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Disagree",
+          "requiresInput": false
+        },
+        {
+          "text": "Neutral",
+          "requiresInput": false
+        },
+        {
+          "text": "Agree",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "A26",
+      "questionText": "Do you agree malaria and other worm infestations can lead to anaemia?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Disagree",
+          "requiresInput": false
+        },
+        {
+          "text": "Neutral",
+          "requiresInput": false
+        },
+        {
+          "text": "Agree",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P27",
+      "questionText": "Do you include Green Leafy Vegetables (GLVs) in your diet?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P29",
+      "questionText": "Do you consume Meat/Chicken?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P31",
+      "questionText": "Do you consume organ meats?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P33",
+      "questionText": "Do you consume pulses or legumes?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P35",
+      "questionText": "Do you consume dry fish?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P37",
+      "questionText": "Do you eat citrus foods like orange, amla, lemon?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P39",
+      "questionText": "Do you usually consume tea/coffee with meals?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P40",
+      "questionText": "Do you usually skip meals?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P41",
+      "questionText": "Do you consume any special food which you think can help treat anaemia?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": true,
+          "inputPlaceholder": "if yes, can you list the foods?"
+
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P43",
+      "questionText": "Do you use any local remedies to treat anaemia?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": true,
+          "inputPlaceholder": "if yes, can you tell the remedy used?"
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P45",
+      "questionText": "Have you checked your haemoglobin levels in the past one year?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P46",
+      "questionText": "Were you prescribed IFA tablets in the last one year?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P47",
+      "questionText": "Did you take IFA tablets in the last one year when prescribed?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P48",
+      "questionText": "Did you take deworming tablets in the past 6 months when prescribed?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P49",
+      "questionText": "Do you wash the fruits and vegetables before consuming?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P50",
+      "questionText": "Do you wash your hands before having a meal?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P51",
+      "questionText": "Do you wash your hands with soap and water every time after defaecation?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P28",
+      "questionText": "If yes, how often do you include GLVs in your diet?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Everyday",
+          "requiresInput": false
+        },
+        {
+          "text": "More than 3 times a week",
+          "requiresInput": false
+        },
+        {
+          "text": "2-3 times a week",
+          "requiresInput": false
+        },
+        {
+          "text": "Once a week",
+          "requiresInput": false
+        },
+        {
+          "text": "Once in a fortnight",
+          "requiresInput": false
+        },
+        {
+          "text": "Once in a month",
+          "requiresInput": false
+        },
+        {
+          "text": "Sometimes",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P30",
+      "questionText": "If yes, how often do you include meat/chicken in your diet?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Everyday",
+          "requiresInput": false
+        },
+        {
+          "text": "More than 3 times a week",
+          "requiresInput": false
+        },
+        {
+          "text": "2-3 times a week",
+          "requiresInput": false
+        },
+        {
+          "text": "Once a week",
+          "requiresInput": false
+        },
+        {
+          "text": "Once in a fortnight",
+          "requiresInput": false
+        },
+        {
+          "text": "Once in a month",
+          "requiresInput": false
+        },
+        {
+          "text": "Sometimes",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P32",
+      "questionText": "If yes, how often do you include organ meats in your diet?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Everyday",
+          "requiresInput": false
+        },
+        {
+          "text": "More than 3 times a week",
+          "requiresInput": false
+        },
+        {
+          "text": "2-3 times a week",
+          "requiresInput": false
+        },
+        {
+          "text": "Once a week",
+          "requiresInput": false
+        },
+        {
+          "text": "Once in a fortnight",
+          "requiresInput": false
+        },
+        {
+          "text": "Once in a month",
+          "requiresInput": false
+        },
+        {
+          "text": "Sometimes",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P34",
+      "questionText": "If yes, how often do you include pulses/legumes in your diet?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Everyday",
+          "requiresInput": false
+        },
+        {
+          "text": "More than 3 times a week",
+          "requiresInput": false
+        },
+        {
+          "text": "2-3 times a week",
+          "requiresInput": false
+        },
+        {
+          "text": "Once a week",
+          "requiresInput": false
+        },
+        {
+          "text": "Once in a fortnight",
+          "requiresInput": false
+        },
+        {
+          "text": "Once in a month",
+          "requiresInput": false
+        },
+        {
+          "text": "Sometimes",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P36",
+      "questionText": "If yes, how often do you include dry fish in your diet?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Everyday",
+          "requiresInput": false
+        },
+        {
+          "text": "More than 3 times a week",
+          "requiresInput": false
+        },
+        {
+          "text": "2-3 times a week",
+          "requiresInput": false
+        },
+        {
+          "text": "Once a week",
+          "requiresInput": false
+        },
+        {
+          "text": "Once in a fortnight",
+          "requiresInput": false
+        },
+        {
+          "text": "Once in a month",
+          "requiresInput": false
+        },
+        {
+          "text": "Sometimes",
+          "requiresInput": false
+        }
+      ]
+    },
+    {
+      "questionNumber": "P38",
+      "questionText": "If yes, how often do you include citrus foods in your diet?",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Everyday",
+          "requiresInput": false
+        },
+        {
+          "text": "More than 3 times a week",
+          "requiresInput": false
+        },
+        {
+          "text": "2-3 times a week",
+          "requiresInput": false
+        },
+        {
+          "text": "Once a week",
+          "requiresInput": false
+        },
+        {
+          "text": "Once in a fortnight",
+          "requiresInput": false
+        },
+        {
+          "text": "Once in a month",
+          "requiresInput": false
+        },
+        {
+          "text": "Sometimes",
+          "requiresInput": false
+        }
+      ]
+    }
+  ]
+}

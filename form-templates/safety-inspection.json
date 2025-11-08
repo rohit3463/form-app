@@ -1,0 +1,110 @@
+{
+  "title": "Health & Safety Inspection",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Is the workplace clean and organized?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": true,
+          "inputPlaceholder": "Describe the issues found..."
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Are fire extinguishers present and accessible?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": true,
+          "inputPlaceholder": "Specify locations missing extinguishers..."
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "What safety equipment is available? (Select all that apply)",
+      "questionType": "multiselect",
+      "options": [
+        {
+          "text": "Hard hats",
+          "requiresInput": false
+        },
+        {
+          "text": "Safety goggles",
+          "requiresInput": false
+        },
+        {
+          "text": "Gloves",
+          "requiresInput": false
+        },
+        {
+          "text": "Safety boots",
+          "requiresInput": false
+        },
+        {
+          "text": "High visibility vests",
+          "requiresInput": false
+        },
+        {
+          "text": "Other",
+          "requiresInput": true,
+          "inputPlaceholder": "Specify other equipment..."
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Are emergency exits clearly marked and unobstructed?",
+      "questionType": "yes/no",
+      "options": [
+        {
+          "text": "Yes",
+          "requiresInput": false
+        },
+        {
+          "text": "No",
+          "requiresInput": true,
+          "inputPlaceholder": "Describe the obstructions or missing signs..."
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Overall safety rating",
+      "questionType": "mcq",
+      "options": [
+        {
+          "text": "Excellent",
+          "requiresInput": false
+        },
+        {
+          "text": "Good",
+          "requiresInput": false
+        },
+        {
+          "text": "Fair",
+          "requiresInput": true,
+          "inputPlaceholder": "What improvements are needed?"
+        },
+        {
+          "text": "Poor",
+          "requiresInput": true,
+          "inputPlaceholder": "Describe critical issues requiring immediate attention..."
+        }
+      ]
+    }
+  ]
+}
